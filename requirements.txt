@@ -1,0 +1,20 @@
+qrcode[pil]
+
+How to Save It
+
+Open Visual Studio Code
+
+Create a new file
+
+Name it requirements.txt
+
+Paste only the line above
+
+Save the file in the same folder as your Python program
+Why This Is Correct
+
+qrcode → Library used to generate QR codes
+
+[pil] → Installs Pillow, which is required to create and save image files
+
+This is the standard and expected manifest file content.
